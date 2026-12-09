@@ -103,4 +103,9 @@ Use `SKILL.md` as instructions for an AI agent, or run the small rule-based scri
 
 ## 作者
 
-刘易斯 Lewis · X [@LiuLiuchn](https://x.com/LiuLiuchn)
+刘易斯 Lewis
+
+- X：[@LiuLiuchn](https://x.com/LiuLiuchn)
+- GitHub：[@lewisliu620](https://github.com/lewisliu620)
+- 抖音：刘易斯探 Agent（抖音号 893795350），[主页](https://www.douyin.com/user/MS4wLjABAAAABJUANhk8RyrJCqQmEc2pYUYI_6uYcLhdSCw0hN6PHaM)
+- 视频号：刘易斯探Agent（视频号 ID：`sph4eC4oIRoexdt`）。视频号没有可以在浏览器里直接打开的公开主页链接，在微信里搜这个名字或这个 ID 就能找到。

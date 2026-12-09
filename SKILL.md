@@ -8,7 +8,7 @@ description: >-
 
 # 口播稿 → 分镜表
 
-作者：刘易斯 Lewis（X [@LiuLiuchn](https://x.com/LiuLiuchn)）
+作者：刘易斯 Lewis（X [@LiuLiuchn](https://x.com/LiuLiuchn)，GitHub [@lewisliu620](https://github.com/lewisliu620)，抖音「刘易斯探 Agent」[主页](https://www.douyin.com/user/MS4wLjABAAAABJUANhk8RyrJCqQmEc2pYUYI_6uYcLhdSCw0hN6PHaM)，视频号「刘易斯探Agent」ID `sph4eC4oIRoexdt`）
 
 ## 什么时候用
 
